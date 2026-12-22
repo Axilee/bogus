@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boguś</title>
+<meta name="description" content="Klikaj, rozwalaj i uruchom Wielki Komputer.">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Gra Boguś"></canvas>
+<div id="heat"></div>
+<div id="hud" class="off">
+  <div id="bank" title="Karty dziurkowane"><i class="card"></i><b id="cards">0</b></div>
+  <div id="stage"><div class="lbl"><span id="stName"></span><span id="stPct"></span></div><div class="bar"><i id="stBar"></i></div><div id="mods"></div></div>
+  <div id="tools"></div>
+  <div id="combo"><b id="cN">0</b><span id="cM"></span><div class="bar"><i id="cT"></i></div></div>
+  <div id="dock"><button id="coffee" type="button"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="mc"><path d="M12 18h34v34a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6z"/></clipPath></defs><path d="M46 26h6a7 7 0 0 1 7 7v4a7 7 0 0 1-7 7h-6" fill="none" stroke="#3a2a26" stroke-width="5"/><g clip-path="url(#mc)"><rect x="8" y="14" width="44" height="48" fill="#fff1d6"/><rect id="cofFill" x="8" y="58" width="44" height="44" fill="#8a4a26"/></g><path d="M12 18h34v34a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6z" fill="none" stroke="#3a2a26" stroke-width="5" stroke-linejoin="round"/><g id="steam" fill="none" stroke="#b8512e" stroke-width="4" stroke-linecap="round"><path d="M22 11c-4-4 4-5 0-9"/><path d="M35 11c-4-4 4-5 0-9"/></g></svg><span id="cofL">Kawa</span></button><div id="ups"></div></div>
+</div>
+<div id="bubble"></div>
+<div id="shout"><b></b><span></span></div>
+<div id="title"><h1 aria-label="Boguś"></h1><p id="go">Wczytuję taśmy…</p><button id="fresh" type="button" hidden>Zacznij od nowa</button></div>
+<div id="win" hidden><div class="sheet"><h2>Hello, World!</h2><p>Wielki Komputer działa. Boguś wraca do kawy.</p><dl id="stats"></dl><div class="row"><button id="again" type="button">Jeszcze raz, karty warte więcej</button><button id="stay" type="button" class="alt">Zostań i rozwalaj</button></div></div></div>
+<div id="nope" hidden></div>
+<script type="module" src="/src/main.js"></script>
+<script src="/_agentation/overlay.js" defer></script>
+</body>
+</html>
