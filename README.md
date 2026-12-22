@@ -4,6 +4,8 @@
 
 Klikana gra 3D na komputer. Boguś, weteran serwerowni z lat 60., rozwala wszystko na wyspie, zbiera karty dziurkowane i uruchamia Wielki Komputer.
 
+Zagraj: https://bogus.axile.pl
+
 Sterowanie: klik (cios), przytrzymanie i puszczenie (wielki cios), spacja (turbo kawa), 1–6 (ulepszenia), M (dźwięk).
 
 ## Uruchamianie
@@ -13,6 +15,15 @@ npm install
 npm run dev      # http://127.0.0.1:3012 (dopisz ?test, żeby mieć w konsoli obiekt game)
 npm run build    # wynik w dist/, do skopiowania na serwer plików statycznych
 ```
+
+## Publikowanie
+
+- `scripts/deploy-www.sh`: https://bogus.axile.pl, uruchamiany z komputera w sieci domowej. Wycina z `index.html` nakładkę do komentarzy (`/_agentation/overlay.js`), bo działa ona tylko w coopie.
+- `scripts/publish.sh`: https://bogus.coop.axile.pl, uruchamiany w kontenerze coop (wersja robocza, za logowaniem).
+
+Scalenie do `main` niczego samo nie publikuje. Powrót do starszej wersji: przełącz się na wcześniejszy commit i uruchom skrypt jeszcze raz.
+
+## Budowa
 
 Three.js rysuje obraz, a Rapier (WebAssembly) liczy fizykę. Muzyka i część efektów powstają w kodzie (`src/audio.js`).
 
